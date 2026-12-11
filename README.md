@@ -23,7 +23,7 @@ Pristina is growing fast, and its bus routes need regular review. The data alrea
 - **Trust by default:** mandatory citations, citation verification, abstention, confidence score, trilingual evaluation set.
 
 ## Architecture
-![RouteLens architecture](docs/RouteLens_architecture.png)
+![RouteLens architecture](RouteLens_architecture.png)
 
 | Layer | Components | Origin |
 |---|---|---|
